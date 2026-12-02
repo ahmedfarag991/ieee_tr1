@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Two inputs, A (ui[0]) and B (ui[1]), feed eight gates built with Verilog operators. The design is purely combinational: no clock is used, outputs change as soon as the inputs change.
 
 ## How to test
 
-Explain how to use your project
+Flip the two input switches and watch the eight LEDs. Compare with the truth tables. The simulation testbench checks all four input combinations.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Two switches (or DIP switches) on ui[0], ui[1] and 8 LEDs on the outputs.
